@@ -1,1 +1,63 @@
 /*  your css code here. If applicable */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+}
+
+.container {
+    width: 600px;
+    min-height: 500px;
+    margin: 20px auto;
+    background-color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 40px;
+    font-style: italic;
+}
+
+#game-setup input {
+    display: block;
+    width: 250px;
+    padding: 10px;
+    margin: 10px auto;
+    font-size: 20px;
+}
+
+#submit {
+    width: 300px;
+    padding: 12px;
+    font-size: 20px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.message {
+    font-size: 24px;
+    margin: 20px;
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 125px);
+    grid-template-rows: repeat(3, 125px);
+    justify-content: center;
+}
+
+.cell {
+    background-color: pink;
+    border: 1px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.cell:hover {
+    background-color: lightpink;
+}
